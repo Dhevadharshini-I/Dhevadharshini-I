@@ -1,4 +1,4 @@
-Hey there, I'm an Engineering Student! 👋
+# Hey there! 👋 I'm an Engineering Student
 
 I learn by building, experimenting, and turning random ideas into real-world projects.
 
